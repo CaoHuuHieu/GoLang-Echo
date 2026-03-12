@@ -1,0 +1,8 @@
+apis/DefaultApi.ts
+apis/index.ts
+docs/DefaultApi.md
+docs/Pong.md
+index.ts
+models/Pong.ts
+models/index.ts
+runtime.ts
